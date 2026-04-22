@@ -95,8 +95,17 @@ nav {
 }
 
 .logo img {
-    height: 60px;
+    height: 50px;
     width: auto;
+    transition: var(--transition);
+}
+
+.logo:hover img {
+    transform: scale(1.05);
+}
+
+.header-light .logo img {
+    filter: brightness(0) invert(1);
 }
 
 .logo:hover {
@@ -519,8 +528,20 @@ footer {
     .hero-content h1 { font-size: 56px; }
     .hero-image { 
         order: -1;
-        max-width: 300px;
+        max-width: 250px;
         margin: 0 auto;
+    }
+    
+    header {
+        padding: 10px 0;
+    }
+
+    .logo img {
+        height: 40px;
+    }
+
+    .mobile-menu-btn {
+        font-size: 20px;
     }
 }
 
