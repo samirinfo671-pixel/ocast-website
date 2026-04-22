@@ -1,0 +1,14 @@
+node_modules
+.gemini
+tmp_clone
+/.trigger_preview*
+/scrape_all.js
+/replace.js
+/fix_all.cjs
+/global_fix.js
+/repair.cjs
+/restore_edits.cjs
+/package.json
+/package-lock.json
+/getcod.cgi
+/closedhand.cur
